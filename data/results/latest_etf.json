@@ -1,22 +1,22 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:38:11",
+  "generated_at": "2026-12-07T16:08:07",
   "etfs": [
     {
       "code": "0050.TW",
       "name": "元大台灣50",
-      "price": 93.15,
-      "ma50": 103.13,
-      "ma200": 97.16,
+      "price": 91.65,
+      "ma50": 103.1,
+      "ma200": 97.15,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 103.13,
-      "exit_price": 97.16
+      "entry_price": 103.1,
+      "exit_price": 97.15
     },
     {
       "code": "0056.TW",
       "name": "元大高股息",
-      "price": 46.52,
+      "price": 46.57,
       "ma50": 52.85,
       "ma200": 46.78,
       "signal": "red",
@@ -49,13 +49,13 @@
     {
       "code": "2330.TW",
       "name": "台積電",
-      "price": 2195.0,
-      "ma50": 2342.8,
-      "ma200": 2246.81,
+      "price": 2140.0,
+      "ma50": 2341.7,
+      "ma200": 2246.54,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 2342.8,
-      "exit_price": 2246.81
+      "entry_price": 2341.7,
+      "exit_price": 2246.54
     },
     {
       "code": "SMH",
@@ -82,7 +82,7 @@
     {
       "code": "00981A.TW",
       "name": "統一增長",
-      "price": 21.75,
+      "price": 21.3,
       "ma50": 26.27,
       "ma200": 26.11,
       "signal": "red",

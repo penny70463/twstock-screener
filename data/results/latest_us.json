@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-07T10:38:02+08:00",
+  "generated_at": "2026-12-07T16:07:58+08:00",
   "params": {
     "top_n": 200,
     "advisor_threshold": 80
@@ -14,7 +14,7 @@
     "ma120": 7576.0,
     "exposure": 0.30000000000000004,
     "trend_score": 0.3,
-    "breadth": 64.3,
+    "breadth": 64.2,
     "realized_vol": 27.9,
     "vol_scale": 0.54
   },
@@ -701,9 +701,9 @@
       "市場": "US",
       "industry_category": "Energy",
       "close": 212.31,
-      "總分": 96.4,
+      "總分": 96.3,
       "趨勢": 100.0,
-      "動能": 96.4,
+      "動能": 96.3,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -746,9 +746,9 @@
       "市場": "US",
       "industry_category": "Industrials",
       "close": 324.28,
-      "總分": 96.2,
+      "總分": 96.1,
       "趨勢": 100.0,
-      "動能": 96.2,
+      "動能": 96.1,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -791,9 +791,9 @@
       "市場": "US",
       "industry_category": "Financials",
       "close": 163.19,
-      "總分": 96.0,
+      "總分": 95.9,
       "趨勢": 72.0,
-      "動能": 96.0,
+      "動能": 95.9,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -1517,7 +1517,7 @@
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
-      "RS": 93.0,
+      "RS": 92.0,
       "短線停損": 410.06,
       "短線張數": 99,
       "波段停損": 389.52,
@@ -2231,9 +2231,9 @@
       "市場": "US",
       "industry_category": "Materials",
       "close": 66.95,
-      "總分": 89.3,
+      "總分": 89.2,
       "趨勢": 100.0,
-      "動能": 89.3,
+      "動能": 89.2,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -2276,9 +2276,9 @@
       "市場": "US",
       "industry_category": "Consumer Discretionary",
       "close": 369.84,
-      "總分": 88.9,
+      "總分": 88.8,
       "趨勢": 100.0,
-      "動能": 88.9,
+      "動能": 88.8,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -2321,9 +2321,9 @@
       "市場": "US",
       "industry_category": "Information Technology",
       "close": 466.61,
-      "總分": 88.7,
+      "總分": 88.6,
       "趨勢": 100.0,
-      "動能": 88.7,
+      "動能": 88.6,
       "量能": 100.0,
       "籌碼": null,
       "營收": null,
@@ -2366,9 +2366,9 @@
       "市場": "US",
       "industry_category": "Industrials",
       "close": 302.24,
-      "總分": 88.5,
+      "總分": 88.4,
       "趨勢": 100.0,
-      "動能": 88.5,
+      "動能": 88.4,
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
@@ -2411,9 +2411,9 @@
       "市場": "US",
       "industry_category": "Financials",
       "close": 430.97,
-      "總分": 88.3,
+      "總分": 88.2,
       "趨勢": 100.0,
-      "動能": 88.3,
+      "動能": 88.2,
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
@@ -2456,9 +2456,9 @@
       "市場": "US",
       "industry_category": "Financials",
       "close": 377.29,
-      "總分": 87.9,
+      "總分": 87.8,
       "趨勢": 100.0,
-      "動能": 87.9,
+      "動能": 87.8,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -2501,9 +2501,9 @@
       "市場": "US",
       "industry_category": "Health Care",
       "close": 366.83,
-      "總分": 87.7,
+      "總分": 87.6,
       "趨勢": 100.0,
-      "動能": 87.7,
+      "動能": 87.6,
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
@@ -3581,9 +3581,9 @@
       "市場": "US",
       "industry_category": "Consumer Staples",
       "close": 35.16,
-      "總分": 82.0,
+      "總分": 81.9,
       "趨勢": 100.0,
-      "動能": 82.0,
+      "動能": 81.9,
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
@@ -3626,9 +3626,9 @@
       "市場": "US",
       "industry_category": "Consumer Discretionary",
       "close": 180.46,
-      "總分": 81.8,
+      "總分": 81.7,
       "趨勢": 100.0,
-      "動能": 81.8,
+      "動能": 81.7,
       "量能": 100.0,
       "籌碼": null,
       "營收": null,
@@ -3671,9 +3671,9 @@
       "市場": "US",
       "industry_category": "Utilities",
       "close": 88.15,
-      "總分": 81.6,
+      "總分": 81.5,
       "趨勢": 100.0,
-      "動能": 81.6,
+      "動能": 81.5,
       "量能": 46.7,
       "籌碼": null,
       "營收": null,
@@ -3716,9 +3716,9 @@
       "市場": "US",
       "industry_category": "Energy",
       "close": 149.91,
-      "總分": 81.4,
+      "總分": 81.3,
       "趨勢": 100.0,
-      "動能": 81.4,
+      "動能": 81.3,
       "量能": 100.0,
       "籌碼": null,
       "營收": null,
@@ -3761,9 +3761,9 @@
       "市場": "US",
       "industry_category": "Financials",
       "close": 267.39,
-      "總分": 81.2,
+      "總分": 81.1,
       "趨勢": 100.0,
-      "動能": 81.2,
+      "動能": 81.1,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -3806,9 +3806,9 @@
       "市場": "US",
       "industry_category": "Consumer Staples",
       "close": 45.15,
-      "總分": 81.0,
+      "總分": 80.9,
       "趨勢": 100.0,
-      "動能": 81.0,
+      "動能": 80.9,
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
@@ -3851,9 +3851,9 @@
       "市場": "US",
       "industry_category": "Industrials",
       "close": 206.97,
-      "總分": 80.8,
+      "總分": 80.7,
       "趨勢": 100.0,
-      "動能": 80.8,
+      "動能": 80.7,
       "量能": 53.3,
       "籌碼": null,
       "營收": null,
@@ -3896,9 +3896,9 @@
       "市場": "US",
       "industry_category": "Health Care",
       "close": 64.88,
-      "總分": 80.6,
+      "總分": 80.5,
       "趨勢": 100.0,
-      "動能": 80.6,
+      "動能": 80.5,
       "量能": 46.7,
       "籌碼": null,
       "營收": null,
@@ -3941,9 +3941,9 @@
       "市場": "US",
       "industry_category": "Industrials",
       "close": 627.11,
-      "總分": 80.2,
+      "總分": 80.1,
       "趨勢": 68.0,
-      "動能": 80.2,
+      "動能": 80.1,
       "量能": 0.0,
       "籌碼": null,
       "營收": null,
@@ -3979,154 +3979,9 @@
       ],
       "change_pct": 1.43,
       "capped": false
-    },
-    {
-      "stock_id": "BBY",
-      "stock_name": "Best Buy",
-      "市場": "US",
-      "industry_category": "Consumer Discretionary",
-      "close": 105.61,
-      "總分": 80.0,
-      "趨勢": 100.0,
-      "動能": 80.0,
-      "量能": 53.3,
-      "籌碼": null,
-      "營收": null,
-      "RS": 80.0,
-      "短線停損": 102.03,
-      "短線張數": 426,
-      "波段停損": 100.24,
-      "波段張數": 426,
-      "長線停損": 96.66,
-      "長線張數": 426,
-      "訊號": "動能多方、站上200日線、逼近52週高、量能堆積",
-      "sparkline": [
-        99.63,
-        106.28,
-        104.1,
-        105.16,
-        103.41,
-        104.07,
-        103.35,
-        98.4,
-        100.31,
-        99.27,
-        97.95,
-        97.0,
-        99.62,
-        102.58,
-        104.18,
-        102.75,
-        103.59,
-        103.82,
-        104.43,
-        105.61
-      ],
-      "change_pct": 1.13,
-      "capped": false
     }
   ],
   "themes": [
-    {
-      "name": "防禦型消費：食品飲料、菸草與家用個人護理",
-      "reason": "這些都是必需消費品公司，產品包括飲料、食品、菸草和家用個人護理用品。需求穩定、定價能力強，景氣不好時仍有防禦性。",
-      "stocks": [
-        {
-          "code": "KO",
-          "name": "Coca-Cola Company (The)"
-        },
-        {
-          "code": "MO",
-          "name": "Altria"
-        },
-        {
-          "code": "CHD",
-          "name": "Church & Dwight"
-        },
-        {
-          "code": "PM",
-          "name": "Philip Morris International"
-        },
-        {
-          "code": "KDP",
-          "name": "Keurig Dr Pepper"
-        },
-        {
-          "code": "MNST",
-          "name": "Monster Beverage"
-        },
-        {
-          "code": "SJM",
-          "name": "J.M. Smucker Company (The)"
-        },
-        {
-          "code": "CL",
-          "name": "Colgate-Palmolive"
-        }
-      ]
-    },
-    {
-      "name": "REITs（房地產投資信託）",
-      "reason": "這些都是持有商業不動產並收租的 REITs，物業類型涵蓋飯店、購物中心和自助倉儲。股價和利率、租金與出租率高度相關。",
-      "stocks": [
-        {
-          "code": "HST",
-          "name": "Host Hotels & Resorts"
-        },
-        {
-          "code": "KIM",
-          "name": "Kimco Realty"
-        },
-        {
-          "code": "SPG",
-          "name": "Simon Property Group"
-        },
-        {
-          "code": "PSA",
-          "name": "Public Storage"
-        },
-        {
-          "code": "FRT",
-          "name": "Federal Realty Investment Trust"
-        },
-        {
-          "code": "EXR",
-          "name": "Extra Space Storage"
-        }
-      ]
-    },
-    {
-      "name": "包裝材料",
-      "reason": "這些公司生產紙箱和金屬飲料罐等包裝材料，需求來自消費品與工業出貨量。原物料成本和產能利用率決定獲利。",
-      "stocks": [
-        {
-          "code": "PKG",
-          "name": "Packaging Corporation of America"
-        },
-        {
-          "code": "BALL",
-          "name": "Ball Corporation"
-        }
-      ]
-    },
-    {
-      "name": "受監管電力公用事業",
-      "reason": "這些是受費率監管的電力公用事業，收益穩定、配息高。資料中心帶動的用電成長與利率走勢是主要驅動因素。",
-      "stocks": [
-        {
-          "code": "EVRG",
-          "name": "Evergy"
-        },
-        {
-          "code": "ED",
-          "name": "Consolidated Edison"
-        },
-        {
-          "code": "PNW",
-          "name": "Pinnacle West Capital"
-        }
-      ]
-    },
     {
       "name": "生技製藥",
       "reason": "這些是大型製藥與生技公司，業務涵蓋處方藥、疫苗與學名藥。新藥管線、專利到期和藥價政策是共同的影響因素。",
@@ -4188,52 +4043,42 @@
       ]
     },
     {
-      "name": "油氣探勘與生產（上游）",
-      "reason": "這些是油氣探勘和生產商，營收直接受原油與天然氣價格影響。產量成長和資本紀律決定股東回報。",
-      "stocks": [
-        {
-          "code": "CVX",
-          "name": "Chevron Corporation"
-        },
-        {
-          "code": "XOM",
-          "name": "ExxonMobil"
-        },
-        {
-          "code": "COP",
-          "name": "ConocoPhillips"
-        },
-        {
-          "code": "APA",
-          "name": "APA Corporation"
-        },
-        {
-          "code": "EOG",
-          "name": "EOG Resources"
-        }
-      ]
-    },
-    {
-      "name": "油氣管線與中游設施",
-      "reason": "這類公司提供天然氣的集輸、處理和運輸服務。營收以收費型合約為主，現金流較穩定。",
-      "stocks": [
-        {
-          "code": "TRGP",
-          "name": "Targa Resources"
-        }
-      ]
-    },
-    {
       "name": "零售通路",
       "reason": "這些是折價百貨和消費電子零售商。業績受美國消費力和庫存管理影響。",
       "stocks": [
         {
           "code": "TGT",
           "name": "Target Corporation"
+        }
+      ]
+    },
+    {
+      "name": "REITs（房地產投資信託）",
+      "reason": "這些都是持有商業不動產並收租的 REITs，物業類型涵蓋飯店、購物中心和自助倉儲。股價和利率、租金與出租率高度相關。",
+      "stocks": [
+        {
+          "code": "HST",
+          "name": "Host Hotels & Resorts"
         },
         {
-          "code": "BBY",
-          "name": "Best Buy"
+          "code": "KIM",
+          "name": "Kimco Realty"
+        },
+        {
+          "code": "SPG",
+          "name": "Simon Property Group"
+        },
+        {
+          "code": "FRT",
+          "name": "Federal Realty Investment Trust"
+        },
+        {
+          "code": "EXR",
+          "name": "Extra Space Storage"
+        },
+        {
+          "code": "PSA",
+          "name": "Public Storage"
         }
       ]
     },
@@ -4268,6 +4113,30 @@
       ]
     },
     {
+      "name": "工業分銷",
+      "reason": "這些是 MRO 工業用品分銷商，業績反映製造業活動和庫存週期。",
+      "stocks": [
+        {
+          "code": "GWW",
+          "name": "W. W. Grainger"
+        },
+        {
+          "code": "FAST",
+          "name": "Fastenal"
+        }
+      ]
+    },
+    {
+      "name": "油氣管線與中游設施",
+      "reason": "這類公司提供天然氣的集輸、處理和運輸服務。營收以收費型合約為主，現金流較穩定。",
+      "stocks": [
+        {
+          "code": "TRGP",
+          "name": "Targa Resources"
+        }
+      ]
+    },
+    {
       "name": "管理式醫療與醫療通路",
       "reason": "這些公司經營健康保險或藥品分銷，屬於醫療支付和通路環節。醫療使用率、Medicare 政策與藥品流量決定獲利。",
       "stocks": [
@@ -4286,20 +4155,6 @@
       ]
     },
     {
-      "name": "工業分銷",
-      "reason": "這些是 MRO 工業用品分銷商，業績反映製造業活動和庫存週期。",
-      "stocks": [
-        {
-          "code": "GWW",
-          "name": "W. W. Grainger"
-        },
-        {
-          "code": "FAST",
-          "name": "Fastenal"
-        }
-      ]
-    },
-    {
       "name": "鐵路運輸",
       "reason": "這些是北美一級鐵路公司，具有寡占路網優勢。貨運量和營運效率是主要驅動因素。",
       "stocks": [
@@ -4314,16 +4169,40 @@
       ]
     },
     {
-      "name": "物流與快遞運輸",
-      "reason": "這些公司提供快遞和貨運承攬服務，與全球貿易量及包裹需求連動。",
+      "name": "防禦型消費：食品飲料、菸草與家用個人護理",
+      "reason": "這些都是必需消費品公司，產品包括飲料、食品、菸草和家用個人護理用品。需求穩定、定價能力強，景氣不好時仍有防禦性。",
       "stocks": [
         {
-          "code": "FDX",
-          "name": "FedEx"
+          "code": "KO",
+          "name": "Coca-Cola Company (The)"
         },
         {
-          "code": "EXPD",
-          "name": "Expeditors International"
+          "code": "MO",
+          "name": "Altria"
+        },
+        {
+          "code": "CHD",
+          "name": "Church & Dwight"
+        },
+        {
+          "code": "PM",
+          "name": "Philip Morris International"
+        },
+        {
+          "code": "CL",
+          "name": "Colgate-Palmolive"
+        },
+        {
+          "code": "SJM",
+          "name": "J.M. Smucker Company (The)"
+        },
+        {
+          "code": "KDP",
+          "name": "Keurig Dr Pepper"
+        },
+        {
+          "code": "MNST",
+          "name": "Monster Beverage"
         }
       ]
     },
@@ -4338,22 +4217,52 @@
       ]
     },
     {
-      "name": "硬碟與企業儲存系統",
-      "reason": "這類公司提供企業資料儲存系統，需求來自資料量成長和混合雲部署。",
-      "stocks": [
-        {
-          "code": "NTAP",
-          "name": "NetApp"
-        }
-      ]
-    },
-    {
       "name": "鋼鐵製造",
       "reason": "這類公司以電弧爐煉鋼，業績受鋼價和營建、基建需求驅動。",
       "stocks": [
         {
           "code": "NUE",
           "name": "Nucor"
+        }
+      ]
+    },
+    {
+      "name": "油氣探勘與生產（上游）",
+      "reason": "這些是油氣探勘和生產商，營收直接受原油與天然氣價格影響。產量成長和資本紀律決定股東回報。",
+      "stocks": [
+        {
+          "code": "CVX",
+          "name": "Chevron Corporation"
+        },
+        {
+          "code": "XOM",
+          "name": "ExxonMobil"
+        },
+        {
+          "code": "COP",
+          "name": "ConocoPhillips"
+        },
+        {
+          "code": "APA",
+          "name": "APA Corporation"
+        },
+        {
+          "code": "EOG",
+          "name": "EOG Resources"
+        }
+      ]
+    },
+    {
+      "name": "物流與快遞運輸",
+      "reason": "這些公司提供快遞和貨運承攬服務，與全球貿易量及包裹需求連動。",
+      "stocks": [
+        {
+          "code": "FDX",
+          "name": "FedEx"
+        },
+        {
+          "code": "EXPD",
+          "name": "Expeditors International"
         }
       ]
     },
@@ -4424,20 +4333,6 @@
       ]
     },
     {
-      "name": "醫療器材與耗材",
-      "reason": "這些公司生產醫療耗材和藥物遞送元件，需求穩定，與醫療使用量和生物藥產量連動。",
-      "stocks": [
-        {
-          "code": "BDX",
-          "name": "Becton Dickinson"
-        },
-        {
-          "code": "WST",
-          "name": "West Pharmaceutical Services"
-        }
-      ]
-    },
-    {
       "name": "電商平台",
       "reason": "這類公司經營線上交易市集，靠成交金額和抽成獲利。",
       "stocks": [
@@ -4454,6 +4349,52 @@
         {
           "code": "AMD",
           "name": "Advanced Micro Devices"
+        }
+      ]
+    },
+    {
+      "name": "受監管電力公用事業",
+      "reason": "這些是受費率監管的電力公用事業，收益穩定、配息高。資料中心帶動的用電成長與利率走勢是主要驅動因素。",
+      "stocks": [
+        {
+          "code": "ED",
+          "name": "Consolidated Edison"
+        },
+        {
+          "code": "PNW",
+          "name": "Pinnacle West Capital"
+        },
+        {
+          "code": "EVRG",
+          "name": "Evergy"
+        }
+      ]
+    },
+    {
+      "name": "醫療器材與耗材",
+      "reason": "這些公司生產醫療耗材和藥物遞送元件，需求穩定，與醫療使用量和生物藥產量連動。",
+      "stocks": [
+        {
+          "code": "BDX",
+          "name": "Becton Dickinson"
+        },
+        {
+          "code": "WST",
+          "name": "West Pharmaceutical Services"
+        }
+      ]
+    },
+    {
+      "name": "休閒娛樂：玩具 IP 與現場演出",
+      "reason": "這些公司經營玩具 IP 授權和演唱會票務，屬於非必需的娛樂消費支出。",
+      "stocks": [
+        {
+          "code": "HAS",
+          "name": "Hasbro"
+        },
+        {
+          "code": "LYV",
+          "name": "Live Nation Entertainment"
         }
       ]
     },
@@ -4496,26 +4437,16 @@
       ]
     },
     {
-      "name": "休閒娛樂：玩具 IP 與現場演出",
-      "reason": "這些公司經營玩具 IP 授權和演唱會票務，屬於非必需的娛樂消費支出。",
+      "name": "包裝材料",
+      "reason": "這些公司生產紙箱和金屬飲料罐等包裝材料，需求來自消費品與工業出貨量。原物料成本和產能利用率決定獲利。",
       "stocks": [
         {
-          "code": "HAS",
-          "name": "Hasbro"
+          "code": "BALL",
+          "name": "Ball Corporation"
         },
         {
-          "code": "LYV",
-          "name": "Live Nation Entertainment"
-        }
-      ]
-    },
-    {
-      "name": "連鎖餐飲",
-      "reason": "這類公司經營休閒餐飲連鎖品牌，業績看同店銷售和食材、人力成本。",
-      "stocks": [
-        {
-          "code": "DRI",
-          "name": "Darden Restaurants"
+          "code": "PKG",
+          "name": "Packaging Corporation of America"
         }
       ]
     },
@@ -4574,6 +4505,26 @@
         {
           "code": "MSI",
           "name": "Motorola Solutions"
+        }
+      ]
+    },
+    {
+      "name": "硬碟與企業儲存系統",
+      "reason": "這類公司提供企業資料儲存系統，需求來自資料量成長和混合雲部署。",
+      "stocks": [
+        {
+          "code": "NTAP",
+          "name": "NetApp"
+        }
+      ]
+    },
+    {
+      "name": "連鎖餐飲",
+      "reason": "這類公司經營休閒餐飲連鎖品牌，業績看同店銷售和食材、人力成本。",
+      "stocks": [
+        {
+          "code": "DRI",
+          "name": "Darden Restaurants"
         }
       ]
     },

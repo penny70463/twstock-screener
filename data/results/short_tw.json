@@ -1,1 +1,1 @@
-{"date": "2026-12-04", "generated_at": "2026-12-07T10:43:04", "regime": "mixed", "params": {"stop_profit_pct": 0.03, "stop_loss_pct": 0.1, "min_pullback": 0.03, "short_allowed": true}, "stocks": []}
+{"date": "2026-12-07", "generated_at": "2026-12-07T16:12:05", "regime": "bearish", "params": {"stop_profit_pct": 0.03, "stop_loss_pct": 0.1, "min_pullback": 0.03, "short_allowed": true}, "stocks": []}
