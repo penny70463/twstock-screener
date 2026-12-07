@@ -1,50 +1,50 @@
 {
   "etfs": {
-    "0050.TW": "yellow",
-    "VOO": "yellow",
-    "2330.TW": "yellow",
+    "0050.TW": "red",
+    "VOO": "red",
+    "2330.TW": "red",
     "SMH": "red",
     "SOXQ": "red",
     "00981A.TW": "red"
   },
   "exposure": {
     "TW": 0.0,
-    "US": 0.25
+    "US": 0.30000000000000004
   },
   "kd_0050.TW": {
-    "k": 80.4,
-    "d": 64.2
+    "k": 69.1,
+    "d": 71.3
   },
   "kd_VOO": {
-    "k": 79.4,
-    "d": 61.1
+    "k": 80.4,
+    "d": 72.9
   },
   "kd_SMH": {
-    "k": 62.9,
-    "d": 49.4
+    "k": 68.4,
+    "d": 61.1
   },
   "kd_SOXQ": {
-    "k": 65.6,
-    "d": 51.6
+    "k": 71.3,
+    "d": 63.5
   },
   "kd_2330.TW": {
-    "k": 82.1,
-    "d": 70.1
+    "k": 70.3,
+    "d": 72.1
   },
   "kd_00981A.TW": {
-    "k": 84.0,
-    "d": 66.7
+    "k": 66.8,
+    "d": 71.5
   },
   "macro": {
     "regime": "deteriorating",
     "etfs": {
       "0050.TW": {
         "action": "wait",
-        "signal": "yellow"
+        "signal": "red"
       },
       "VOO": {
         "action": "wait",
-        "signal": "yellow"
+        "signal": "red"
       }
     },
     "action": "wait"

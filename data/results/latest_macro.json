@@ -3,22 +3,22 @@
   "regime_zh": "警戒",
   "legs": {
     "sahm": {
-      "value": 0.0,
-      "date": "2026-10-01",
+      "value": -0.03,
+      "date": "2026-11-01",
       "triggered": false,
       "status": "ok"
     },
     "curve": {
-      "value": 0.21,
-      "date": "2026-12-02",
+      "value": 0.22,
+      "date": "2026-12-04",
       "inverted": false,
       "status": "ok"
     },
     "hy": {
-      "value": 351.0,
-      "date": "2026-12-01",
-      "widen_3m": 85.0,
-      "status": "watch"
+      "value": 348.0,
+      "date": "2026-12-03",
+      "widen_3m": 80.0,
+      "status": "ok"
     },
     "fedfunds": {
       "value": 3.88,
@@ -28,20 +28,20 @@
     }
   },
   "reasons": [
-    "Sahm 0.00",
-    "2s10s 0.21%",
-    "HY OAS 351bp轉差",
+    "Sahm -0.03",
+    "2s10s 0.22%",
+    "HY OAS 348bp",
     "Fed 3.88%升息中"
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-07",
   "etfs": {
     "0050.TW": {
       "action": "wait",
-      "signal": "yellow"
+      "signal": "red"
     },
     "VOO": {
       "action": "wait",
-      "signal": "yellow"
+      "signal": "red"
     }
   }
 }
