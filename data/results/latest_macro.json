@@ -10,14 +10,14 @@
     },
     "curve": {
       "value": 0.14,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "inverted": false,
       "status": "ok"
     },
     "hy": {
-      "value": 376.0,
-      "date": "2026-12-10",
-      "widen_3m": 111.0,
+      "value": 380.0,
+      "date": "2026-12-11",
+      "widen_3m": 115.0,
       "status": "watch"
     },
     "fedfunds": {
@@ -30,10 +30,10 @@
   "reasons": [
     "Sahm -0.03",
     "2s10s 0.14%",
-    "HY OAS 376bp轉差",
+    "HY OAS 380bp轉差",
     "Fed 3.88%升息中"
   ],
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "etfs": {
     "0050.TW": {
       "action": "wait",
