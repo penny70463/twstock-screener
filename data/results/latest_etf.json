@@ -1,215 +1,215 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T16:09:15",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T16:08:58",
   "etfs": [
     {
       "code": "0050.TW",
       "name": "元大台灣50",
-      "price": 85.0,
-      "ma50": 100.24,
-      "ma200": 97.54,
+      "price": 86.5,
+      "ma50": 99.7,
+      "ma200": 97.58,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 100.24,
-      "exit_price": 97.54
+      "entry_price": 99.7,
+      "exit_price": 97.58
     },
     {
       "code": "0056.TW",
       "name": "元大高股息",
-      "price": 43.3,
-      "ma50": 51.9,
-      "ma200": 47.04,
+      "price": 44.17,
+      "ma50": 51.47,
+      "ma200": 47.12,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 51.9,
-      "exit_price": 47.04
+      "entry_price": 51.47,
+      "exit_price": 47.12
     },
     {
       "code": "VOO",
       "name": "S&P 500",
       "price": 641.02,
-      "ma50": 685.69,
-      "ma200": 674.05,
+      "ma50": 684.19,
+      "ma200": 674.16,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 685.69,
-      "exit_price": 674.05
+      "entry_price": 684.19,
+      "exit_price": 674.16
     },
     {
       "code": "QQQ",
       "name": "Nasdaq 100",
       "price": 631.8,
-      "ma50": 683.85,
-      "ma200": 685.53,
+      "ma50": 681.3,
+      "ma200": 685.69,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 683.85,
-      "exit_price": 685.53
+      "entry_price": 681.3,
+      "exit_price": 685.69
     },
     {
       "code": "2330.TW",
       "name": "台積電",
-      "price": 2000.0,
-      "ma50": 2284.27,
-      "ma200": 2245.56,
+      "price": 2020.0,
+      "ma50": 2273.34,
+      "ma200": 2245.7,
       "signal": "red",
       "desc": "空頭觀望",
-      "entry_price": 2284.27,
-      "exit_price": 2245.56
+      "entry_price": 2273.34,
+      "exit_price": 2245.7
     },
     {
       "code": "SMH",
       "name": "半導體 (SMH)",
       "price": 414.88,
-      "ma50": 497.72,
-      "ma200": 527.24,
+      "ma50": 493.37,
+      "ma200": 527.36,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 497.72,
-      "exit_price": 527.24
+      "entry_price": 493.37,
+      "exit_price": 527.36
     },
     {
       "code": "SOXQ",
       "name": "半導體 (SOXQ)",
       "price": 70.03,
-      "ma50": 81.49,
-      "ma200": 86.53,
+      "ma50": 80.81,
+      "ma200": 86.58,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 81.49,
-      "exit_price": 86.53
+      "entry_price": 80.81,
+      "exit_price": 86.58
     },
     {
       "code": "00981A.TW",
       "name": "統一增長",
-      "price": 19.3,
-      "ma50": 25.03,
-      "ma200": 26.2,
+      "price": 20.05,
+      "ma50": 24.79,
+      "ma200": 26.21,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 25.03,
-      "exit_price": 26.2
+      "entry_price": 24.79,
+      "exit_price": 26.21
     },
     {
       "code": "XLK",
       "name": "科技 (XLK)",
       "price": 153.19,
-      "ma50": 173.59,
-      "ma200": 172.56,
+      "ma50": 172.61,
+      "ma200": 172.64,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 173.59,
-      "exit_price": 172.56
+      "entry_price": 172.61,
+      "exit_price": 172.64
     },
     {
       "code": "XLF",
       "name": "金融 (XLF)",
       "price": 53.66,
-      "ma50": 56.19,
-      "ma200": 54.09,
+      "ma50": 56.18,
+      "ma200": 54.11,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 56.19,
-      "exit_price": 54.09
+      "entry_price": 56.18,
+      "exit_price": 54.11
     },
     {
       "code": "XLC",
       "name": "通訊 (XLC)",
       "price": 108.85,
-      "ma50": 107.45,
-      "ma200": 111.03,
+      "ma50": 107.39,
+      "ma200": 110.99,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 107.45,
-      "exit_price": 111.03
+      "entry_price": 107.39,
+      "exit_price": 110.99
     },
     {
       "code": "XLV",
       "name": "醫療 (XLV)",
       "price": 178.4,
-      "ma50": 180.89,
-      "ma200": 162.17,
+      "ma50": 181.11,
+      "ma200": 162.28,
       "signal": "yellow",
       "desc": "波段轉弱",
-      "entry_price": 180.89,
-      "exit_price": 162.17
+      "entry_price": 181.11,
+      "exit_price": 162.28
     },
     {
       "code": "XLE",
       "name": "能源 (XLE)",
       "price": 58.28,
-      "ma50": 64.18,
-      "ma200": 59.85,
+      "ma50": 64.07,
+      "ma200": 59.86,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 64.18,
-      "exit_price": 59.85
+      "entry_price": 64.07,
+      "exit_price": 59.86
     },
     {
       "code": "XLY",
       "name": "非必須消費 (XLY)",
       "price": 115.43,
-      "ma50": 116.54,
-      "ma200": 115.16,
+      "ma50": 116.61,
+      "ma200": 115.17,
       "signal": "yellow",
       "desc": "波段轉弱",
-      "entry_price": 116.54,
-      "exit_price": 115.16
+      "entry_price": 116.61,
+      "exit_price": 115.17
     },
     {
       "code": "XLP",
       "name": "必需消費 (XLP)",
       "price": 89.05,
-      "ma50": 89.25,
-      "ma200": 84.6,
+      "ma50": 89.4,
+      "ma200": 84.62,
       "signal": "yellow",
       "desc": "波段轉弱",
-      "entry_price": 89.25,
-      "exit_price": 84.6
+      "entry_price": 89.4,
+      "exit_price": 84.62
     },
     {
       "code": "XLI",
       "name": "工業 (XLI)",
       "price": 162.15,
-      "ma50": 166.86,
-      "ma200": 172.05,
+      "ma50": 166.67,
+      "ma200": 171.99,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 166.86,
-      "exit_price": 172.05
+      "entry_price": 166.67,
+      "exit_price": 171.99
     },
     {
       "code": "XLU",
       "name": "公用事業 (XLU)",
       "price": 42.15,
-      "ma50": 42.96,
-      "ma200": 43.78,
+      "ma50": 42.98,
+      "ma200": 43.76,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 42.96,
-      "exit_price": 43.78
+      "entry_price": 42.98,
+      "exit_price": 43.76
     },
     {
       "code": "XLRE",
       "name": "房地產 (XLRE)",
       "price": 43.54,
-      "ma50": 43.17,
-      "ma200": 43.16,
+      "ma50": 43.22,
+      "ma200": 43.17,
       "signal": "green",
       "desc": "波段強勢",
-      "entry_price": 43.17,
-      "exit_price": 43.16
+      "entry_price": 43.22,
+      "exit_price": 43.17
     },
     {
       "code": "XLB",
       "name": "原物料 (XLB)",
       "price": 49.1,
-      "ma50": 51.17,
-      "ma200": 50.83,
+      "ma50": 51.16,
+      "ma200": 50.82,
       "signal": "red",
       "desc": "趨勢破壞",
-      "entry_price": 51.17,
-      "exit_price": 50.83
+      "entry_price": 51.16,
+      "exit_price": 50.82
     }
   ]
 }
