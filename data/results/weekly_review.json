@@ -1,308 +1,308 @@
 {
-  "review_date": "2026-12-19",
-  "generated_at": "2026-12-19T15:16:20+08:00",
+  "review_date": "2026-12-26",
+  "generated_at": "2026-12-26T15:59:43+08:00",
   "markets": [
     {
       "market": "TW",
-      "select_date": "本週 (12-14 ~ 12-17)",
-      "review_date": "2026-12-19",
+      "select_date": "本週 (12-21 ~ 12-24)",
+      "review_date": "2026-12-26",
       "total": 10,
-      "win_count": 4,
-      "win_rate": 40.0,
-      "avg_return": -0.32,
+      "win_count": 3,
+      "win_rate": 30.0,
+      "avg_return": 1.3,
       "segments": {
         "top3": {
           "total": 7,
-          "win_count": 4,
-          "win_rate": 57.1,
-          "avg_return": 0.96
+          "win_count": 3,
+          "win_rate": 42.9,
+          "avg_return": 3.46
         },
         "top10": {
           "total": 10,
-          "win_count": 4,
-          "win_rate": 40.0,
-          "avg_return": -0.32
+          "win_count": 3,
+          "win_rate": 30.0,
+          "avg_return": 1.3
         },
         "all": {
           "total": 10,
-          "win_count": 4,
-          "win_rate": 40.0,
-          "avg_return": -0.32
+          "win_count": 3,
+          "win_rate": 30.0,
+          "avg_return": 1.3
         }
       },
       "capped_stats": {
         "capped": {
-          "total": 1,
+          "total": 2,
           "win_count": 0,
           "win_rate": 0.0,
-          "avg_return": -4.98
+          "avg_return": -3.51
         },
         "uncapped": {
-          "total": 9,
-          "win_count": 4,
-          "win_rate": 44.4,
-          "avg_return": 0.2
+          "total": 8,
+          "win_count": 3,
+          "win_rate": 37.5,
+          "avg_return": 2.5
         }
       },
       "benchmark": {
-        "universe_n": 491,
-        "universe_up": 407,
-        "universe_hit_rate": 82.9,
+        "universe_n": 453,
+        "universe_up": 129,
+        "universe_hit_rate": 28.5,
         "window": [
-          "2026-12-14",
-          "2026-12-17"
+          "2026-12-21",
+          "2026-12-24"
         ],
         "source": "cache",
         "index": "0050",
-        "index_return": 3.33
+        "index_return": -4.19
       },
-      "lift_top3": -25.8,
+      "lift_top3": 14.4,
       "top3": [
         {
-          "name": "瑞祺電通",
-          "ret": 9.25
+          "name": "中磊",
+          "ret": 29.13
         },
         {
-          "name": "宸曜",
-          "ret": 5.56
+          "name": "關貿",
+          "ret": 3.03
         },
         {
-          "name": "大國鋼",
-          "ret": 2.35
+          "name": "國泰網路資安",
+          "ret": 0.07
         }
       ],
       "bottom3": [
         {
-          "name": "撼訊",
-          "ret": -4.49
+          "name": "大統益",
+          "ret": -3.87
         },
         {
-          "name": "關貿",
-          "ret": -4.98
+          "name": "鈞興-KY",
+          "ret": -3.92
         },
         {
-          "name": "晉泰",
-          "ret": -7.19
+          "name": "鈊象",
+          "ret": -4.29
         }
       ],
       "details": [
         {
-          "code": "4105.TWO",
-          "name": "東洋",
-          "base_price": 87.6,
-          "current_price": 88.7,
-          "return_pct": 1.26,
+          "code": "6183.TW",
+          "name": "關貿",
+          "base_price": 115.5,
+          "current_price": 119.0,
+          "return_pct": 3.03,
           "first_rank": 1,
           "capped": false
         },
         {
-          "code": "6150.TWO",
-          "name": "撼訊",
-          "base_price": 89.0,
-          "current_price": 85.0,
-          "return_pct": -4.49,
+          "code": "5388.TW",
+          "name": "中磊",
+          "base_price": 84.8,
+          "current_price": 109.5,
+          "return_pct": 29.13,
           "first_rank": 2,
-          "capped": false
-        },
-        {
-          "code": "8415.TWO",
-          "name": "大國鋼",
-          "base_price": 51.0,
-          "current_price": 52.2,
-          "return_pct": 2.35,
-          "first_rank": 3,
-          "capped": false
-        },
-        {
-          "code": "6743.TW",
-          "name": "安普新",
-          "base_price": 35.45,
-          "current_price": 34.1,
-          "return_pct": -3.81,
-          "first_rank": 4,
-          "capped": false
-        },
-        {
-          "code": "6221.TWO",
-          "name": "晉泰",
-          "base_price": 50.1,
-          "current_price": 46.5,
-          "return_pct": -7.19,
-          "first_rank": 1,
-          "capped": false
-        },
-        {
-          "code": "6416.TW",
-          "name": "瑞祺電通",
-          "base_price": 146.0,
-          "current_price": 159.5,
-          "return_pct": 9.25,
-          "first_rank": 2,
-          "capped": false
-        },
-        {
-          "code": "6922.TWO",
-          "name": "宸曜",
-          "base_price": 234.0,
-          "current_price": 247.0,
-          "return_pct": 5.56,
-          "first_rank": 1,
           "capped": false
         },
         {
           "code": "00875.TW",
           "name": "國泰網路資安",
-          "base_price": 69.9,
-          "current_price": 69.9,
-          "return_pct": 0.0,
+          "base_price": 75.65,
+          "current_price": 75.7,
+          "return_pct": 0.07,
           "first_rank": 3,
           "capped": false
         },
         {
-          "code": "6183.TW",
-          "name": "關貿",
-          "base_price": 110.5,
-          "current_price": 105.0,
-          "return_pct": -4.98,
+          "code": "2480.TW",
+          "name": "敦陽科",
+          "base_price": 209.5,
+          "current_price": 203.0,
+          "return_pct": -3.1,
           "first_rank": 4,
           "capped": true
         },
         {
+          "code": "3293.TWO",
+          "name": "鈊象",
+          "base_price": 839.0,
+          "current_price": 803.0,
+          "return_pct": -4.29,
+          "first_rank": 5,
+          "capped": false
+        },
+        {
           "code": "1232.TW",
           "name": "大統益",
-          "base_price": 178.5,
-          "current_price": 176.5,
-          "return_pct": -1.12,
+          "base_price": 181.0,
+          "current_price": 174.0,
+          "return_pct": -3.87,
           "first_rank": 6,
+          "capped": false
+        },
+        {
+          "code": "4561.TWO",
+          "name": "健椿",
+          "base_price": 51.4,
+          "current_price": 49.75,
+          "return_pct": -3.21,
+          "first_rank": 1,
+          "capped": false
+        },
+        {
+          "code": "6579.TW",
+          "name": "研揚",
+          "base_price": 169.5,
+          "current_price": 168.0,
+          "return_pct": -0.88,
+          "first_rank": 2,
+          "capped": false
+        },
+        {
+          "code": "4571.TW",
+          "name": "鈞興-KY",
+          "base_price": 204.0,
+          "current_price": 196.0,
+          "return_pct": -3.92,
+          "first_rank": 3,
+          "capped": true
+        },
+        {
+          "code": "6214.TW",
+          "name": "精誠",
+          "base_price": 235.5,
+          "current_price": 235.5,
+          "return_pct": 0.0,
+          "first_rank": 1,
           "capped": false
         }
       ]
     },
     {
       "market": "US",
-      "select_date": "本週 (12-14 ~ 12-17)",
-      "review_date": "2026-12-19",
-      "total": 39,
-      "win_count": 28,
-      "win_rate": 71.8,
-      "avg_return": 1.54,
+      "select_date": "本週 (12-21 ~ 12-23)",
+      "review_date": "2026-12-26",
+      "total": 37,
+      "win_count": 34,
+      "win_rate": 91.9,
+      "avg_return": 1.45,
       "segments": {
         "top3": {
           "total": 3,
           "win_count": 3,
           "win_rate": 100.0,
-          "avg_return": 6.15
+          "avg_return": 1.46
         },
         "top10": {
-          "total": 11,
-          "win_count": 9,
-          "win_rate": 81.8,
-          "avg_return": 2.77
+          "total": 10,
+          "win_count": 8,
+          "win_rate": 80.0,
+          "avg_return": 1.05
         },
         "all": {
-          "total": 39,
-          "win_count": 28,
-          "win_rate": 71.8,
-          "avg_return": 1.54
+          "total": 37,
+          "win_count": 34,
+          "win_rate": 91.9,
+          "avg_return": 1.45
         }
       },
       "capped_stats": {
         "capped": {
-          "total": 1,
-          "win_count": 1,
+          "total": 3,
+          "win_count": 3,
           "win_rate": 100.0,
-          "avg_return": 5.18
+          "avg_return": 1.87
         },
         "uncapped": {
-          "total": 38,
-          "win_count": 27,
-          "win_rate": 71.1,
-          "avg_return": 1.45
+          "total": 34,
+          "win_count": 31,
+          "win_rate": 91.2,
+          "avg_return": 1.41
         }
       },
       "benchmark": {
         "universe_n": 515,
-        "universe_up": 270,
-        "universe_hit_rate": 52.4,
+        "universe_up": 380,
+        "universe_hit_rate": 73.8,
         "window": [
-          "2026-12-14",
-          "2026-12-17"
+          "2026-12-21",
+          "2026-12-23"
         ],
         "source": "cache",
         "index": "SPY",
-        "index_return": 3.11
+        "index_return": 0.4
       },
-      "lift_top3": 47.6,
+      "lift_top3": 26.2,
       "top3": [
         {
-          "name": "Advanced Micro Devices",
-          "ret": 12.85
-        },
-        {
           "name": "Nucor",
-          "ret": 8.9
+          "ret": 3.79
         },
         {
-          "name": "Valero Energy",
-          "ret": 7.93
+          "name": "Cardinal Health",
+          "ret": 3.21
+        },
+        {
+          "name": "CSX Corporation",
+          "ret": 2.93
         }
       ],
       "bottom3": [
         {
-          "name": "Johnson & Johnson",
-          "ret": -2.09
+          "name": "Viatris",
+          "ret": -0.05
         },
         {
-          "name": "Merck & Co.",
-          "ret": -2.14
+          "name": "Target Corporation",
+          "ret": -0.78
         },
         {
-          "name": "Hasbro",
-          "ret": -4.69
+          "name": "Advanced Micro Devices",
+          "ret": -4.72
         }
       ],
       "details": [
         {
-          "code": "MRNA",
-          "name": "Moderna",
-          "base_price": 227.18,
-          "current_price": 240.76,
-          "return_pct": 5.98,
+          "code": "MPC",
+          "name": "Marathon Petroleum",
+          "base_price": 362.5,
+          "current_price": 366.14,
+          "return_pct": 1.0,
           "first_rank": 1,
           "capped": false
         },
         {
-          "code": "MPC",
-          "name": "Marathon Petroleum",
-          "base_price": 344.2,
-          "current_price": 359.81,
-          "return_pct": 4.54,
+          "code": "MRNA",
+          "name": "Moderna",
+          "base_price": 245.66,
+          "current_price": 250.86,
+          "return_pct": 2.12,
           "first_rank": 2,
           "capped": false
         },
         {
           "code": "VLO",
           "name": "Valero Energy",
-          "base_price": 331.09,
-          "current_price": 357.36,
-          "return_pct": 7.93,
+          "base_price": 360.98,
+          "current_price": 365.52,
+          "return_pct": 1.26,
           "first_rank": 3,
+          "capped": true
+        },
+        {
+          "code": "TGT",
+          "name": "Target Corporation",
+          "base_price": 159.19,
+          "current_price": 157.95,
+          "return_pct": -0.78,
+          "first_rank": 4,
           "capped": false
         },
         {
           "code": "VTRS",
           "name": "Viatris",
-          "base_price": 19.61,
-          "current_price": 19.74,
-          "return_pct": 0.66,
-          "first_rank": 4,
-          "capped": false
-        },
-        {
-          "code": "KO",
-          "name": "Coca-Cola Company (The)",
-          "base_price": 93.43,
-          "current_price": 93.38,
+          "base_price": 19.59,
+          "current_price": 19.58,
           "return_pct": -0.05,
           "first_rank": 5,
           "capped": false
@@ -310,313 +310,293 @@
         {
           "code": "PSX",
           "name": "Phillips 66",
-          "base_price": 234.33,
-          "current_price": 246.47,
-          "return_pct": 5.18,
+          "base_price": 248.6,
+          "current_price": 252.81,
+          "return_pct": 1.69,
           "first_rank": 6,
           "capped": true
         },
         {
-          "code": "TGT",
-          "name": "Target Corporation",
-          "base_price": 162.87,
-          "current_price": 166.83,
-          "return_pct": 2.43,
+          "code": "DGX",
+          "name": "Quest Diagnostics",
+          "base_price": 268.34,
+          "current_price": 271.21,
+          "return_pct": 1.07,
           "first_rank": 7,
           "capped": false
         },
         {
-          "code": "HST",
-          "name": "Host Hotels & Resorts",
-          "base_price": 24.48,
-          "current_price": 24.03,
-          "return_pct": -1.84,
+          "code": "KO",
+          "name": "Coca-Cola Company (The)",
+          "base_price": 92.78,
+          "current_price": 94.07,
+          "return_pct": 1.39,
           "first_rank": 8,
-          "capped": false
-        },
-        {
-          "code": "TRV",
-          "name": "Travelers Companies (The)",
-          "base_price": 374.94,
-          "current_price": 380.27,
-          "return_pct": 1.42,
-          "first_rank": 9,
           "capped": false
         },
         {
           "code": "TRGP",
           "name": "Targa Resources",
-          "base_price": 294.98,
-          "current_price": 305.66,
-          "return_pct": 3.62,
-          "first_rank": 10,
-          "capped": false
-        },
-        {
-          "code": "GWW",
-          "name": "W. W. Grainger",
-          "base_price": 1421.24,
-          "current_price": 1427.24,
-          "return_pct": 0.42,
-          "first_rank": 11,
-          "capped": false
-        },
-        {
-          "code": "DGX",
-          "name": "Quest Diagnostics",
-          "base_price": 262.49,
-          "current_price": 271.81,
-          "return_pct": 3.55,
-          "first_rank": 12,
-          "capped": false
-        },
-        {
-          "code": "CVX",
-          "name": "Chevron Corporation",
-          "base_price": 196.88,
-          "current_price": 200.57,
-          "return_pct": 1.87,
-          "first_rank": 13,
-          "capped": false
-        },
-        {
-          "code": "AIZ",
-          "name": "Assurant",
-          "base_price": 300.73,
-          "current_price": 299.92,
-          "return_pct": -0.27,
-          "first_rank": 14,
-          "capped": false
-        },
-        {
-          "code": "MSI",
-          "name": "Motorola Solutions",
-          "base_price": 554.59,
-          "current_price": 558.38,
-          "return_pct": 0.68,
-          "first_rank": 15,
-          "capped": false
-        },
-        {
-          "code": "CSX",
-          "name": "CSX Corporation",
-          "base_price": 47.87,
-          "current_price": 48.13,
-          "return_pct": 0.54,
-          "first_rank": 16,
-          "capped": false
-        },
-        {
-          "code": "MRK",
-          "name": "Merck & Co.",
-          "base_price": 138.99,
-          "current_price": 136.02,
-          "return_pct": -2.14,
-          "first_rank": 17,
-          "capped": false
-        },
-        {
-          "code": "NUE",
-          "name": "Nucor",
-          "base_price": 244.86,
-          "current_price": 266.66,
-          "return_pct": 8.9,
-          "first_rank": 18,
-          "capped": false
-        },
-        {
-          "code": "AMGN",
-          "name": "Amgen",
-          "base_price": 474.83,
-          "current_price": 475.54,
-          "return_pct": 0.15,
-          "first_rank": 19,
+          "base_price": 308.51,
+          "current_price": 316.52,
+          "return_pct": 2.6,
+          "first_rank": 9,
           "capped": false
         },
         {
           "code": "LH",
           "name": "Labcorp",
-          "base_price": 375.32,
-          "current_price": 380.37,
-          "return_pct": 1.35,
-          "first_rank": 20,
+          "base_price": 380.49,
+          "current_price": 381.27,
+          "return_pct": 0.2,
+          "first_rank": 10,
           "capped": false
         },
         {
-          "code": "JNJ",
-          "name": "Johnson & Johnson",
-          "base_price": 259.54,
-          "current_price": 254.11,
-          "return_pct": -2.09,
-          "first_rank": 21,
+          "code": "APA",
+          "name": "APA Corporation",
+          "base_price": 40.82,
+          "current_price": 41.91,
+          "return_pct": 2.67,
+          "first_rank": 11,
+          "capped": true
+        },
+        {
+          "code": "AMD",
+          "name": "Advanced Micro Devices",
+          "base_price": 504.94,
+          "current_price": 481.1,
+          "return_pct": -4.72,
+          "first_rank": 12,
           "capped": false
         },
         {
-          "code": "SPG",
-          "name": "Simon Property Group",
-          "base_price": 225.96,
-          "current_price": 221.65,
-          "return_pct": -1.91,
-          "first_rank": 22,
+          "code": "HST",
+          "name": "Host Hotels & Resorts",
+          "base_price": 23.85,
+          "current_price": 23.99,
+          "return_pct": 0.59,
+          "first_rank": 13,
+          "capped": false
+        },
+        {
+          "code": "CVX",
+          "name": "Chevron Corporation",
+          "base_price": 204.29,
+          "current_price": 209.73,
+          "return_pct": 2.66,
+          "first_rank": 14,
+          "capped": false
+        },
+        {
+          "code": "NUE",
+          "name": "Nucor",
+          "base_price": 265.7,
+          "current_price": 275.76,
+          "return_pct": 3.79,
+          "first_rank": 15,
+          "capped": false
+        },
+        {
+          "code": "PANW",
+          "name": "Palo Alto Networks",
+          "base_price": 493.26,
+          "current_price": 500.95,
+          "return_pct": 1.56,
+          "first_rank": 16,
+          "capped": false
+        },
+        {
+          "code": "CRWD",
+          "name": "CrowdStrike",
+          "base_price": 256.12,
+          "current_price": 259.64,
+          "return_pct": 1.37,
+          "first_rank": 17,
+          "capped": false
+        },
+        {
+          "code": "GWW",
+          "name": "W. W. Grainger",
+          "base_price": 1421.31,
+          "current_price": 1433.16,
+          "return_pct": 0.83,
+          "first_rank": 18,
+          "capped": false
+        },
+        {
+          "code": "EOG",
+          "name": "EOG Resources",
+          "base_price": 143.57,
+          "current_price": 147.72,
+          "return_pct": 2.89,
+          "first_rank": 19,
           "capped": false
         },
         {
           "code": "KIM",
           "name": "Kimco Realty",
-          "base_price": 24.86,
-          "current_price": 24.69,
-          "return_pct": -0.68,
+          "base_price": 24.46,
+          "current_price": 25.04,
+          "return_pct": 2.37,
+          "first_rank": 20,
+          "capped": false
+        },
+        {
+          "code": "MSI",
+          "name": "Motorola Solutions",
+          "base_price": 560.19,
+          "current_price": 568.7,
+          "return_pct": 1.52,
+          "first_rank": 21,
+          "capped": false
+        },
+        {
+          "code": "COP",
+          "name": "ConocoPhillips",
+          "base_price": 132.37,
+          "current_price": 136.24,
+          "return_pct": 2.92,
+          "first_rank": 22,
+          "capped": false
+        },
+        {
+          "code": "TRV",
+          "name": "Travelers Companies (The)",
+          "base_price": 379.08,
+          "current_price": 385.98,
+          "return_pct": 1.82,
           "first_rank": 23,
           "capped": false
         },
         {
-          "code": "MAR",
-          "name": "Marriott International",
-          "base_price": 409.43,
-          "current_price": 402.97,
-          "return_pct": -1.58,
+          "code": "CSX",
+          "name": "CSX Corporation",
+          "base_price": 48.1,
+          "current_price": 49.51,
+          "return_pct": 2.93,
           "first_rank": 24,
           "capped": false
         },
         {
-          "code": "NDSN",
-          "name": "Nordson Corporation",
-          "base_price": 324.52,
-          "current_price": 324.57,
-          "return_pct": 0.02,
+          "code": "BDX",
+          "name": "Becton Dickinson",
+          "base_price": 207.25,
+          "current_price": 212.41,
+          "return_pct": 2.49,
           "first_rank": 25,
           "capped": false
         },
         {
           "code": "WST",
           "name": "West Pharmaceutical Services",
-          "base_price": 365.44,
-          "current_price": 376.83,
-          "return_pct": 3.12,
+          "base_price": 377.83,
+          "current_price": 383.56,
+          "return_pct": 1.52,
           "first_rank": 26,
           "capped": false
         },
         {
-          "code": "LIN",
-          "name": "Linde plc",
-          "base_price": 500.69,
-          "current_price": 494.15,
-          "return_pct": -1.31,
+          "code": "AIZ",
+          "name": "Assurant",
+          "base_price": 300.49,
+          "current_price": 305.41,
+          "return_pct": 1.64,
           "first_rank": 27,
           "capped": false
         },
         {
-          "code": "MO",
-          "name": "Altria",
-          "base_price": 75.9,
-          "current_price": 76.39,
-          "return_pct": 0.65,
+          "code": "RVTY",
+          "name": "Revvity",
+          "base_price": 158.39,
+          "current_price": 158.55,
+          "return_pct": 0.1,
           "first_rank": 28,
           "capped": false
         },
         {
-          "code": "CHD",
-          "name": "Church & Dwight",
-          "base_price": 110.07,
-          "current_price": 110.41,
-          "return_pct": 0.31,
+          "code": "CAH",
+          "name": "Cardinal Health",
+          "base_price": 270.18,
+          "current_price": 278.85,
+          "return_pct": 3.21,
           "first_rank": 29,
           "capped": false
         },
         {
           "code": "CNC",
           "name": "Centene Corporation",
-          "base_price": 60.08,
-          "current_price": 62.35,
-          "return_pct": 3.78,
+          "base_price": 64.15,
+          "current_price": 64.35,
+          "return_pct": 0.31,
           "first_rank": 30,
           "capped": false
         },
         {
-          "code": "MU",
-          "name": "Micron Technology",
-          "base_price": 801.79,
-          "current_price": 806.37,
-          "return_pct": 0.57,
-          "first_rank": 5,
+          "code": "JNJ",
+          "name": "Johnson & Johnson",
+          "base_price": 254.43,
+          "current_price": 257.76,
+          "return_pct": 1.31,
+          "first_rank": 20,
           "capped": false
         },
         {
-          "code": "AMD",
-          "name": "Advanced Micro Devices",
-          "base_price": 454.45,
-          "current_price": 512.84,
-          "return_pct": 12.85,
-          "first_rank": 15,
+          "code": "ED",
+          "name": "Consolidated Edison",
+          "base_price": 114.75,
+          "current_price": 118.09,
+          "return_pct": 2.91,
+          "first_rank": 26,
           "capped": false
         },
         {
-          "code": "CAH",
-          "name": "Cardinal Health",
-          "base_price": 264.09,
-          "current_price": 268.2,
-          "return_pct": 1.56,
-          "first_rank": 23,
+          "code": "CHD",
+          "name": "Church & Dwight",
+          "base_price": 110.34,
+          "current_price": 110.75,
+          "return_pct": 0.37,
+          "first_rank": 27,
           "capped": false
         },
         {
-          "code": "HAS",
-          "name": "Hasbro",
-          "base_price": 117.9,
-          "current_price": 112.37,
-          "return_pct": -4.69,
-          "first_rank": 25,
+          "code": "COST",
+          "name": "Costco",
+          "base_price": 1030.56,
+          "current_price": 1051.81,
+          "return_pct": 2.06,
+          "first_rank": 28,
           "capped": false
         },
         {
-          "code": "EG",
-          "name": "Everest Group",
-          "base_price": 384.55,
-          "current_price": 389.61,
-          "return_pct": 1.32,
+          "code": "MO",
+          "name": "Altria",
+          "base_price": 75.8,
+          "current_price": 77.42,
+          "return_pct": 2.14,
           "first_rank": 29,
           "capped": false
         },
         {
-          "code": "COP",
-          "name": "ConocoPhillips",
-          "base_price": 127.07,
-          "current_price": 129.81,
-          "return_pct": 2.16,
-          "first_rank": 14,
-          "capped": false
-        },
-        {
-          "code": "BEN",
-          "name": "Franklin Resources",
-          "base_price": 31.26,
-          "current_price": 31.12,
-          "return_pct": -0.45,
-          "first_rank": 21,
+          "code": "EVRG",
+          "name": "Evergy",
+          "base_price": 83.8,
+          "current_price": 84.62,
+          "return_pct": 0.98,
+          "first_rank": 27,
           "capped": false
         },
         {
           "code": "GILD",
           "name": "Gilead Sciences",
-          "base_price": 154.56,
-          "current_price": 156.56,
-          "return_pct": 1.29,
-          "first_rank": 26,
-          "capped": false
-        },
-        {
-          "code": "BDX",
-          "name": "Becton Dickinson",
-          "base_price": 207.3,
-          "current_price": 207.93,
-          "return_pct": 0.3,
-          "first_rank": 29,
+          "base_price": 161.97,
+          "current_price": 163.33,
+          "return_pct": 0.84,
+          "first_rank": 30,
           "capped": false
         }
       ]
     }
   ],
-  "alerts": [
-    "🟡 🇹🇼 台股 連續 2 週 Top3 命中率輸給股票池（P≤U），近 2 週: -25.8pp, -7.0pp。請持續觀察。"
-  ]
+  "alerts": []
 }
